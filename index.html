@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travelgram — Filipe Leonel Batista</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-header">
+      <div class="page">
+      <div class="nav-header__inner">
+        <a class="logo" href="#">
+          <img
+            class="logo__img"
+            src="assets/Logo.svg"
+            width="162"
+            height="32"
+            alt="Travelgram"
+          />
+        </a>
+        <nav class="nav-items" aria-label="Principal">
+          <button type="button" class="menu-item menu-item--icon-only" aria-label="Buscar">
+            <img
+              class="menu-item__icon"
+              src="assets/MagnifyingGlass.svg"
+              width="24"
+              height="24"
+              alt=""
+            />
+          </button>
+          <a class="menu-item menu-item--link" href="#">Explorar</a>
+          <a class="menu-item menu-item--link" href="#">Minhas viagens</a>
+          <img
+            class="nav-avatar"
+            src="assets/avatar.jpg"
+            width="40"
+            height="40"
+            alt="Foto de perfil de Filipe Leonel Batista"
+          />
+        </nav>
+      </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="about" aria-labelledby="profile-heading">
+        <div class="page about__row">
+        <div class="about__main">
+          <img
+            class="about__profile-pic"
+            src="assets/avatar.jpg"
+            width="176"
+            height="176"
+            alt="Filipe Leonel Batista"
+          />
+          <div class="about__text">
+            <h1 id="profile-heading" class="profile-name">Filipe Leonel Batista</h1>
+            <div class="profile-bio">
+              <p>
+                Full Stack Developer · React, React Native, Node, TypeScript e IA.
+              </p>
+              <p>
+                Aqui compartilho registros de viagens pelo Brasil — Rio Grande do Sul, Mato Grosso e São Paulo — com a mesma curiosidade que levo para o código. Mais em
+                <a class="profile-bio__link" href="https://filipeleonelbatista.github.io/" target="_blank" rel="noopener noreferrer">filipeleonelbatista.github.io</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+        <aside class="about__info" aria-label="Informações do perfil">
+          <div class="info-row">
+            <img
+              class="info-row__icon"
+              src="assets/MapPin.svg"
+              width="24"
+              height="24"
+              alt=""
+            />
+            <p class="info-row__text">Gravataí, RS, Brazil</p>
+          </div>
+          <div class="info-row">
+            <img
+              class="info-row__icon"
+              src="assets/AirplaneTilt.svg"
+              width="24"
+              height="24"
+              alt=""
+            />
+            <p class="info-row__text">RS · MT · SP</p>
+          </div>
+          <div class="info-row">
+            <img
+              class="info-row__icon"
+              src="assets/Image.svg"
+              width="24"
+              height="24"
+              alt=""
+            />
+            <p class="info-row__text">12 fotos</p>
+          </div>
+        </aside>
+        </div>
+      </section>
+
+      <section class="gallery" aria-label="Galeria de fotos">
+        <div class="page">
+        <h2 class="visually-hidden">Fotos das viagens</h2>
+        <div class="gallery__grid">
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 01.png"
+              width="286"
+              height="286"
+              alt="Porto Alegre, Rio Grande do Sul"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 02.png"
+              width="286"
+              height="286"
+              alt="Serra gaúcha, Rio Grande do Sul"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 03.png"
+              width="286"
+              height="286"
+              alt="Gramado, Rio Grande do Sul"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 04.png"
+              width="286"
+              height="286"
+              alt="Paisagem no Rio Grande do Sul"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 05.png"
+              width="286"
+              height="286"
+              alt="Chapada dos Guimarães, Mato Grosso"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 06.png"
+              width="286"
+              height="286"
+              alt="Natureza em Mato Grosso"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 07.png"
+              width="286"
+              height="286"
+              alt="Cuiabá, Mato Grosso"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 08.png"
+              width="286"
+              height="286"
+              alt="Pantanal, Mato Grosso"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 09.png"
+              width="286"
+              height="286"
+              alt="São Paulo à noite"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 10.png"
+              width="286"
+              height="286"
+              alt="Avenida Paulista, São Paulo"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 11.png"
+              width="286"
+              height="286"
+              alt="Parque em São Paulo"
+            />
+          </figure>
+          <figure class="card-photo">
+            <div class="card-photo__skeleton" aria-hidden="true"></div>
+            <img
+              class="card-photo__img"
+              src="assets/Image 12.png"
+              width="286"
+              height="286"
+              alt="Litoral de São Paulo"
+            />
+          </figure>
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="page footer__row">
+      <p class="footer__copy">Travelgram © 2026</p>
+      <div class="footer__links">
+        <a class="footer__link" href="#">Termos de uso</a>
+        <a class="footer__link" href="#">Política de privacidade</a>
+      </div>
+      </div>
+    </footer>
+  </body>
+</html>
